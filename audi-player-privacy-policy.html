@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -40,12 +39,12 @@ footer{margin-top:32px;border-top:1px solid #ddd;padding-top:16px;color:#555}
 <li><strong>Background playback:</strong> FOREGROUND_SERVICE and FOREGROUND_SERVICE_MEDIA_PLAYBACK. Used to keep playback running while you use other apps and to show the playback notification.</li>
 <li><strong>Playback notification:</strong> POST_NOTIFICATIONS. Used to show playback controls, the current track, and playback progress.</li>
 <li><strong>Internet access:</strong> INTERNET and ACCESS_NETWORK_STATE. Used only for advertising, for online album artwork you request, and to check whether a network is available before those requests.</li>
-<li><strong>Advertising ID:</strong> AD_ID. Used by Google AdMob to serve and measure ads. You can reset this ID and limit personalized ads in Android Settings and Google Settings.</li>
+<li><strong>Advertising ID:</strong> AD_ID. Used only through Google AdMob for advertising or marketing, analytics of ad performance, and fraud prevention, security and compliance. You can reset this ID and limit personalized ads in Android Settings and Google Settings.</li>
 <li><strong>Library support permissions:</strong> WAKE_LOCK and RECEIVE_BOOT_COMPLETED are declared by system and library components used by the app. They keep short background work awake and let those components reschedule their own internal work. The app does not restart itself on boot and does not use these permissions to collect data about you.</li>
 </ul>
 <h2>Advertising by Google AdMob</h2>
 <p>AUDI Music Player shows interstitial ads provided by Google AdMob. Ads may appear between tracks and playback of the next track may wait until the ad is dismissed or fails to show.</p>
-<p>AdMob is operated by Google and is governed by Google policies. To serve and measure ads, Google may receive device information, the advertising ID, IP address, approximate location derived from IP address, app interaction data, and ad interaction data. The app does not give AdMob access to your audio files, playlists, or tag edits.</p>
+<p>AdMob is operated by Google and is governed by Google policies. The Google Mobile Ads SDK uses the advertising ID for advertising or marketing, analytics, and fraud prevention, security and compliance. For those purposes, Google may receive device information, the advertising ID, IP address, approximate location derived from IP address, app interaction data, and ad interaction data. The app does not give AdMob access to your audio files, playlists, or tag edits.</p>
 <p>You can control ads in Android Settings, in Google Settings, and in the Google Ads settings for your device, including resetting your advertising ID and choosing not to receive personalized ads. AdMob may still show non-personalized ads after you make that choice.</p>
 <p>For more information, see the Google Privacy Policy at https://policies.google.com/privacy.</p>
 <h2>Online album artwork</h2>
@@ -55,7 +54,7 @@ footer{margin-top:32px;border-top:1px solid #ddd;padding-top:16px;color:#555}
 <p>When you choose an image, the app downloads that image. It is saved to the track or used as a cover only when you apply it. You can continue to use local and embedded covers without using online artwork.</p>
 <h2>Analytics and crash reporting</h2>
 <p>AUDI Music Player itself does not include an analytics SDK and does not include a crash reporting SDK.</p>
-<p>The app does not collect usage analytics, does not track what you listen to, and does not send crash logs to the developer. Google Play and Google AdMob may collect limited diagnostics and ad measurement data under their own policies when you use the app and view ads.</p>
+<p>The app does not collect usage analytics, does not track what you listen to, and does not send crash logs to the developer. The analytics use in the advertising section is limited to AdMob ad performance analytics by the Google Mobile Ads SDK, not analytics of your listening or app usage by the developer. Google Play and Google AdMob may collect limited diagnostics and ad measurement data under their own policies when you use the app and view ads.</p>
 <h2>Data sharing</h2>
 <p>The app does not sell your personal information and does not share your audio files, playlists, favorites, settings, search history, or tag edits with anyone.</p>
 <p>The only data shared with third parties is the limited data needed for the features you use:</p>
